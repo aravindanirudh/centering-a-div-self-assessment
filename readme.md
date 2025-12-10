@@ -4,3 +4,5 @@
 - If I can do this, then I can do anything else
 - All the above lines were typed before trying
 - Now, let me actually try!
+- It has worked! I didn't even flinch!
+- Now, let me make it responsive - as a cherry on top!
